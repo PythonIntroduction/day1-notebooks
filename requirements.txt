@@ -1,1 +1,2 @@
 jupyterlab~=4.4
+dojosw==0.4.0
